@@ -1,0 +1,185 @@
+===== ALLOCATION POLICY TEST =====
+
+========== FIRST FIT ==========
+Allocated 192 MB at offset 0
+Allocated 32 MB at offset 192
+Allocated 416 MB at offset 224
+Allocated 32 MB at offset 640
+Allocated 160 MB at offset 672
+Allocated 128 MB at offset 832
+Freed 192 MB at offset 0
+Freed 416 MB at offset 224
+Freed 160 MB at offset 672
+
+Memory after first six processes:
+
+========== MEMORY ARENA ==========
+Offset       Size         Allocated
+0            192          FALSE
+192          32           TRUE
+224          416          FALSE
+640          32           TRUE
+672          160          FALSE
+832          128          TRUE
+960          64           FALSE
+==================================
+Allocated 108 MB at offset 0
+Allocated 256 MB at offset 224
+Allocated 80 MB at offset 108
+
+Final memory layout:
+
+========== MEMORY ARENA ==========
+Offset       Size         Allocated
+0            108          TRUE
+108          80           TRUE
+188          4            FALSE
+192          32           TRUE
+224          256          TRUE
+480          160          FALSE
+640          32           TRUE
+672          160          FALSE
+832          128          TRUE
+960          64           FALSE
+==================================
+
+FIRST FIT: ALL TESTS PASSED!
+
+========== BEST FIT ==========
+Allocated 192 MB at offset 0
+Allocated 32 MB at offset 192
+Allocated 416 MB at offset 224
+Allocated 32 MB at offset 640
+Allocated 160 MB at offset 672
+Allocated 128 MB at offset 832
+Freed 192 MB at offset 0
+Freed 416 MB at offset 224
+Freed 160 MB at offset 672
+
+Memory after first six processes:
+
+========== MEMORY ARENA ==========
+Offset       Size         Allocated
+0            192          FALSE
+192          32           TRUE
+224          416          FALSE
+640          32           TRUE
+672          160          FALSE
+832          128          TRUE
+960          64           FALSE
+==================================
+Allocated 108 MB at offset 672
+Allocated 256 MB at offset 224
+Allocated 80 MB at offset 480
+
+Final memory layout:
+
+========== MEMORY ARENA ==========
+Offset       Size         Allocated
+0            192          FALSE
+192          32           TRUE
+224          256          TRUE
+480          80           TRUE
+560          80           FALSE
+640          32           TRUE
+672          108          TRUE
+780          52           FALSE
+832          128          TRUE
+960          64           FALSE
+==================================
+
+BEST FIT: ALL TESTS PASSED!
+
+========== NEXT FIT ==========
+Allocated 192 MB at offset 0
+Allocated 32 MB at offset 192
+Allocated 416 MB at offset 224
+Allocated 32 MB at offset 640
+Allocated 160 MB at offset 672
+Allocated 128 MB at offset 832
+Freed 192 MB at offset 0
+Freed 416 MB at offset 224
+Freed 160 MB at offset 672
+
+Memory after first six processes:
+
+========== MEMORY ARENA ==========
+Offset       Size         Allocated
+0            192          FALSE
+192          32           TRUE
+224          416          FALSE
+640          32           TRUE
+672          160          FALSE
+832          128          TRUE
+960          64           FALSE
+==================================
+
+Next Fit pointer: offset 960
+Allocated 108 MB at offset 0
+Allocated 256 MB at offset 224
+Allocated 80 MB at offset 480
+
+Final memory layout:
+
+========== MEMORY ARENA ==========
+Offset       Size         Allocated
+0            108          TRUE
+108          84           FALSE
+192          32           TRUE
+224          256          TRUE
+480          80           TRUE
+560          80           FALSE
+640          32           TRUE
+672          160          FALSE
+832          128          TRUE
+960          64           FALSE
+==================================
+
+NEXT FIT: ALL TESTS PASSED!
+
+========== WORST FIT ==========
+Allocated 192 MB at offset 0
+Allocated 32 MB at offset 192
+Allocated 416 MB at offset 224
+Allocated 32 MB at offset 640
+Allocated 160 MB at offset 672
+Allocated 128 MB at offset 832
+Freed 192 MB at offset 0
+Freed 416 MB at offset 224
+Freed 160 MB at offset 672
+
+Memory after first six processes:
+
+========== MEMORY ARENA ==========
+Offset       Size         Allocated
+0            192          FALSE
+192          32           TRUE
+224          416          FALSE
+640          32           TRUE
+672          160          FALSE
+832          128          TRUE
+960          64           FALSE
+==================================
+Allocated 108 MB at offset 224
+Allocated 256 MB at offset 332
+Allocated 80 MB at offset 0
+
+Final memory layout:
+
+========== MEMORY ARENA ==========
+Offset       Size         Allocated
+0            80           TRUE
+80           112          FALSE
+192          32           TRUE
+224          108          TRUE
+332          256          TRUE
+588          52           FALSE
+640          32           TRUE
+672          160          FALSE
+832          128          TRUE
+960          64           FALSE
+==================================
+
+WORST FIT: ALL TESTS PASSED!
+
+ALL FOUR ALLOCATION POLICIES PASSED!

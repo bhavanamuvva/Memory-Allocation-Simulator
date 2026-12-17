@@ -1,0 +1,14 @@
+name: C build and tests
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile with strict warnings
+        run: make CFLAGS="-Wall -Wextra -Werror -std=c11 -Iinclude"
+      - name: Run unit and integration tests
+        run: make test CFLAGS="-Wall -Wextra -Werror -std=c11 -Iinclude"

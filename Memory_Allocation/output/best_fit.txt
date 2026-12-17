@@ -1,0 +1,336 @@
+
+====================================
+     MEMORY ALLOCATION SIMULATOR
+====================================
+
+Dispatcher initialized successfully.
+Total Memory: 1024 MB
+Time Quantum: 1 second(s)
+Loaded Job 0 | Arrival: 0 | Priority: 1 | CPU: 1 | Memory: 192 MB
+Loaded Job 1 | Arrival: 0 | Priority: 1 | CPU: 3 | Memory: 32 MB
+Loaded Job 2 | Arrival: 0 | Priority: 1 | CPU: 1 | Memory: 416 MB
+Loaded Job 3 | Arrival: 0 | Priority: 1 | CPU: 3 | Memory: 32 MB
+Loaded Job 4 | Arrival: 0 | Priority: 1 | CPU: 1 | Memory: 160 MB
+Loaded Job 5 | Arrival: 0 | Priority: 1 | CPU: 3 | Memory: 128 MB
+Loaded Job 6 | Arrival: 7 | Priority: 1 | CPU: 2 | Memory: 108 MB
+Loaded Job 7 | Arrival: 7 | Priority: 1 | CPU: 2 | Memory: 256 MB
+Loaded Job 8 | Arrival: 7 | Priority: 1 | CPU: 2 | Memory: 80 MB
+
+Total jobs loaded: 9
+
+Starting Dispatcher...
+
+---------- STARTING DISPATCHER ----------
+
+Job 0 arrived at time 0.
+
+Job 1 arrived at time 0.
+
+Job 2 arrived at time 0.
+
+Job 3 arrived at time 0.
+
+Job 4 arrived at time 0.
+
+Job 5 arrived at time 0.
+Allocated 192 MB at offset 0
+Job 0 admitted to Feedback Queue 1.
+Allocated 32 MB at offset 192
+Job 1 admitted to Feedback Queue 1.
+Allocated 416 MB at offset 224
+Job 2 admitted to Feedback Queue 1.
+Allocated 32 MB at offset 640
+Job 3 admitted to Feedback Queue 1.
+Allocated 160 MB at offset 672
+Job 4 admitted to Feedback Queue 1.
+Allocated 128 MB at offset 832
+Job 5 admitted to Feedback Queue 1.
+
+----------------------------------------
+Timer: 0
+Selected Feedback Queue: 1
+Selected Job: 0
+Job 0 started with PID 238.
+Job 0 resumed. PID: 238
+Job 0 executing for 1 second(s).
+Remaining CPU Time for Job 0: 0
+Job 0 terminated. PID: 238
+
+Job 0 completed execution.
+Freed 192 MB at offset 0
+
+Current simulation time: 1
+
+----------------------------------------
+Timer: 1
+Selected Feedback Queue: 1
+Selected Job: 1
+Job 1 started with PID 239.
+Job 1 resumed. PID: 239
+Job 1 executing for 1 second(s).
+Remaining CPU Time for Job 1: 2
+Job 1 suspended. PID: 239
+Job 1 moved to Feedback Queue 2.
+
+Current simulation time: 2
+
+----------------------------------------
+Timer: 2
+Selected Feedback Queue: 1
+Selected Job: 2
+Job 2 started with PID 240.
+Job 2 resumed. PID: 240
+Job 2 executing for 1 second(s).
+Remaining CPU Time for Job 2: 0
+Job 2 terminated. PID: 240
+
+Job 2 completed execution.
+Freed 416 MB at offset 224
+
+Current simulation time: 3
+
+----------------------------------------
+Timer: 3
+Selected Feedback Queue: 1
+Selected Job: 3
+Job 3 started with PID 241.
+Job 3 resumed. PID: 241
+Job 3 executing for 1 second(s).
+Remaining CPU Time for Job 3: 2
+Job 3 suspended. PID: 241
+Job 3 moved to Feedback Queue 2.
+
+Current simulation time: 4
+
+----------------------------------------
+Timer: 4
+Selected Feedback Queue: 1
+Selected Job: 4
+Job 4 started with PID 242.
+Job 4 resumed. PID: 242
+Job 4 executing for 1 second(s).
+Remaining CPU Time for Job 4: 0
+Job 4 terminated. PID: 242
+
+Job 4 completed execution.
+Freed 160 MB at offset 672
+
+Current simulation time: 5
+
+----------------------------------------
+Timer: 5
+Selected Feedback Queue: 1
+Selected Job: 5
+Job 5 started with PID 243.
+Job 5 resumed. PID: 243
+Job 5 executing for 1 second(s).
+Remaining CPU Time for Job 5: 2
+Job 5 suspended. PID: 243
+Job 5 moved to Feedback Queue 2.
+
+Current simulation time: 6
+
+----------------------------------------
+Timer: 6
+Selected Feedback Queue: 2
+Selected Job: 1
+Job 1 resumed. PID: 239
+Job 1 executing for 1 second(s).
+Remaining CPU Time for Job 1: 1
+Job 1 suspended. PID: 239
+
+Job 6 arrived at time 7.
+
+Job 7 arrived at time 7.
+
+Job 8 arrived at time 7.
+Allocated 108 MB at offset 672
+Job 6 admitted to Feedback Queue 1.
+Allocated 256 MB at offset 224
+Job 7 admitted to Feedback Queue 1.
+Allocated 80 MB at offset 480
+Job 8 admitted to Feedback Queue 1.
+Job 1 moved to Feedback Queue 3.
+
+Current simulation time: 7
+
+----------------------------------------
+Timer: 7
+Selected Feedback Queue: 1
+Selected Job: 6
+Job 6 started with PID 244.
+Job 6 resumed. PID: 244
+Job 6 executing for 1 second(s).
+Remaining CPU Time for Job 6: 1
+Job 6 suspended. PID: 244
+Job 6 moved to Feedback Queue 2.
+
+Current simulation time: 8
+
+----------------------------------------
+Timer: 8
+Selected Feedback Queue: 1
+Selected Job: 7
+Job 7 started with PID 245.
+Job 7 resumed. PID: 245
+Job 7 executing for 1 second(s).
+Remaining CPU Time for Job 7: 1
+Job 7 suspended. PID: 245
+Job 7 moved to Feedback Queue 2.
+
+Current simulation time: 9
+
+----------------------------------------
+Timer: 9
+Selected Feedback Queue: 1
+Selected Job: 8
+Job 8 started with PID 246.
+Job 8 resumed. PID: 246
+Job 8 executing for 1 second(s).
+Remaining CPU Time for Job 8: 1
+Job 8 suspended. PID: 246
+Job 8 moved to Feedback Queue 2.
+
+Current simulation time: 10
+
+----------------------------------------
+Timer: 10
+Selected Feedback Queue: 2
+Selected Job: 3
+Job 3 resumed. PID: 241
+Job 3 executing for 1 second(s).
+Remaining CPU Time for Job 3: 1
+Job 3 suspended. PID: 241
+Job 3 moved to Feedback Queue 3.
+
+Current simulation time: 11
+
+----------------------------------------
+Timer: 11
+Selected Feedback Queue: 2
+Selected Job: 5
+Job 5 resumed. PID: 243
+Job 5 executing for 1 second(s).
+Remaining CPU Time for Job 5: 1
+Job 5 suspended. PID: 243
+Job 5 moved to Feedback Queue 3.
+
+Current simulation time: 12
+
+----------------------------------------
+Timer: 12
+Selected Feedback Queue: 2
+Selected Job: 6
+Job 6 resumed. PID: 244
+Job 6 executing for 1 second(s).
+Remaining CPU Time for Job 6: 0
+Job 6 terminated. PID: 244
+
+Job 6 completed execution.
+Freed 108 MB at offset 672
+
+Current simulation time: 13
+
+----------------------------------------
+Timer: 13
+Selected Feedback Queue: 2
+Selected Job: 7
+Job 7 resumed. PID: 245
+Job 7 executing for 1 second(s).
+Remaining CPU Time for Job 7: 0
+Job 7 terminated. PID: 245
+
+Job 7 completed execution.
+Freed 256 MB at offset 224
+
+Current simulation time: 14
+
+----------------------------------------
+Timer: 14
+Selected Feedback Queue: 2
+Selected Job: 8
+Job 8 resumed. PID: 246
+Job 8 executing for 1 second(s).
+Remaining CPU Time for Job 8: 0
+Job 8 terminated. PID: 246
+
+Job 8 completed execution.
+Freed 80 MB at offset 480
+
+Current simulation time: 15
+
+----------------------------------------
+Timer: 15
+Selected Feedback Queue: 3
+Selected Job: 1
+Job 1 resumed. PID: 239
+Job 1 executing for 1 second(s).
+Remaining CPU Time for Job 1: 0
+Job 1 terminated. PID: 239
+
+Job 1 completed execution.
+Freed 32 MB at offset 192
+
+Current simulation time: 16
+
+----------------------------------------
+Timer: 16
+Selected Feedback Queue: 3
+Selected Job: 3
+Job 3 resumed. PID: 241
+Job 3 executing for 1 second(s).
+Remaining CPU Time for Job 3: 0
+Job 3 terminated. PID: 241
+
+Job 3 completed execution.
+Freed 32 MB at offset 640
+
+Current simulation time: 17
+
+----------------------------------------
+Timer: 17
+Selected Feedback Queue: 3
+Selected Job: 5
+Job 5 resumed. PID: 243
+Job 5 executing for 1 second(s).
+Remaining CPU Time for Job 5: 0
+Job 5 terminated. PID: 243
+
+Job 5 completed execution.
+Freed 128 MB at offset 832
+
+Current simulation time: 18
+
+========== FINAL SYSTEM STATUS ==========
+
+========== DISPATCHER STATUS ==========
+Timer: 18
+Completed Jobs: 9
+Total Memory: 1024 MB
+Time Quantum: 1
+
+--- Input Queue ---
+Queue is empty.
+
+--- User Job Queue ---
+Queue is empty.
+
+--- Feedback Queue 1 ---
+Queue is empty.
+
+--- Feedback Queue 2 ---
+Queue is empty.
+
+--- Feedback Queue 3 ---
+Queue is empty.
+
+========== MEMORY ARENA ==========
+Offset       Size         Allocated
+0            1024         FALSE
+==================================
+
+========================================
+
+Dispatcher resources released safely.
+
+Simulation completed successfully.

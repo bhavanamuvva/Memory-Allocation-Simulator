@@ -1,0 +1,18 @@
+# Build artifacts
+*.o
+*.d
+/memory_simulator
+/worker
+/tests/test_queue
+/tests/test_memory
+/tests/test_allocation
+/tests/test_split_merge
+/core
+/core.*
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
